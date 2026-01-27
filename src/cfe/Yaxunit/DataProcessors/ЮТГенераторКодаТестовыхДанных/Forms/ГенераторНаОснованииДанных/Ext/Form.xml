@@ -1,11 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Генератор кода тестовых данных</v8:content>
 		</v8:item>
 	</Title>
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoTitle>false</AutoTitle>
 	<Group>Horizontal</Group>
@@ -16,6 +17,7 @@
 				<Type>CommandBarButton</Type>
 				<DefaultButton>true</DefaultButton>
 				<CommandName>Form.Command.СформироватьТекст</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
 				<ExtendedTooltip name="ФормаСформироватьТекстРасширеннаяПодсказка" id="76">
 					<Visible>false</Visible>
 					<Enabled>false</Enabled>
@@ -138,6 +140,8 @@
 									<v8:content>Данные</v8:content>
 								</v8:item>
 							</Title>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаДанныеРасширеннаяПодсказка" id="80">
 								<Visible>false</Visible>
 								<Enabled>false</Enabled>
@@ -146,6 +150,8 @@
 								<Table name="Данные" id="25">
 									<Representation>List</Representation>
 									<CommandBarLocation>None</CommandBarLocation>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>Данные</DataPath>
 									<ContextMenu name="ДанныеКонтекстноеМеню" id="27"/>
@@ -212,7 +218,6 @@
 												<CheckBoxField name="ДанныеПометка" id="43">
 													<DataPath>Данные.Check</DataPath>
 													<TitleLocation>None</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ДанныеПометкаКонтекстноеМеню" id="44"/>
 													<ExtendedTooltip name="ДанныеПометкаРасширеннаяПодсказка" id="45">
 														<Visible>false</Visible>
@@ -222,6 +227,7 @@
 												<InputField name="ДанныеЗначение" id="38">
 													<DataPath>Данные.Value</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДанныеЗначениеКонтекстноеМеню" id="39"/>
 													<ExtendedTooltip name="ДанныеЗначениеРасширеннаяПодсказка" id="40">
 														<Visible>false</Visible>
@@ -241,6 +247,8 @@
 									<v8:content>Настройки</v8:content>
 								</v8:item>
 							</Title>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="82">
 								<Visible>false</Visible>
 								<Enabled>false</Enabled>
@@ -267,7 +275,6 @@
 								</RadioButtonField>
 								<CheckBoxField name="НастройкиПропускатьПустыеЗначения" id="107">
 									<DataPath>НастройкиПропускатьПустыеЗначения</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НастройкиПропускатьПустыеЗначенияКонтекстноеМеню" id="108"/>
 									<ExtendedTooltip name="НастройкиПропускатьПустыеЗначенияРасширеннаяПодсказка" id="109">
 										<Visible>false</Visible>
@@ -302,7 +309,6 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НастройкиИгнорироватьКодИнициализацииПоТипамКонтекстноеМеню" id="111"/>
 									<ExtendedTooltip name="НастройкиИгнорироватьКодИнициализацииПоТипамРасширеннаяПодсказка" id="112">
 										<Visible>false</Visible>

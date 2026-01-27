@@ -1,12 +1,15 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<Group>Vertical</Group>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
 			<Button name="ФормаСформироватьКод" id="8">
 				<Type>CommandBarButton</Type>
 				<DefaultButton>true</DefaultButton>
 				<CommandName>Form.Command.СформироватьКодДляКонструктораОбъекта</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
 				<ExtendedTooltip name="ФормаСформироватьКодРасширеннаяПодсказка" id="9">
 					<Visible>false</Visible>
 					<Enabled>false</Enabled>
@@ -40,6 +43,7 @@
 					<v8:content>Группа шапка</v8:content>
 				</v8:item>
 			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="2">
@@ -104,7 +108,6 @@
 					<ChildItems>
 						<CheckBoxField name="ИспользоватьМакетыТабличныхЧастей" id="105">
 							<DataPath>ИспользоватьМакетыТабличныхЧастей</DataPath>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьМакетыТабличныхЧастейКонтекстноеМеню" id="106"/>
 							<ExtendedTooltip name="ИспользоватьМакетыТабличныхЧастейРасширеннаяПодсказка" id="107">
 								<Visible>false</Visible>
@@ -119,7 +122,6 @@
 									<v8:content>Использовать макеты движений для формирование кода конструктора движений</v8:content>
 								</v8:item>
 							</ToolTip>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьМакетыРегистровДвиженийКонтекстноеМеню" id="116"/>
 							<ExtendedTooltip name="ИспользоватьМакетыРегистровДвиженийРасширеннаяПодсказка" id="117">
 								<Visible>false</Visible>
@@ -200,9 +202,11 @@
 						</RadioButtonField>
 						<Table name="ИменаРегистров" id="71">
 							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
 							<Header>false</Header>
-							<HorizontalLines>false</HorizontalLines>
-							<VerticalLines>false</VerticalLines>
+							<HorizontalLinesBWA>false</HorizontalLinesBWA>
+							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>ИменаРегистров</DataPath>
@@ -295,7 +299,7 @@
 										<CheckBoxField name="ИменаРегистровПометка" id="99">
 											<DataPath>ИменаРегистров.Check</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ИменаРегистровПометкаКонтекстноеМеню" id="100"/>
 											<ExtendedTooltip name="ИменаРегистровПометкаРасширеннаяПодсказка" id="101">
 												<Visible>false</Visible>
@@ -307,6 +311,7 @@
 								<InputField name="ИменаРегистровПредставление" id="96">
 									<DataPath>ИменаРегистров.Presentation</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИменаРегистровПредставлениеКонтекстноеМеню" id="97"/>
 									<ExtendedTooltip name="ИменаРегистровПредставлениеРасширеннаяПодсказка" id="98">
 										<Visible>false</Visible>
@@ -351,6 +356,8 @@
 							<v8:content>Код модуля страница</v8:content>
 						</v8:item>
 					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="КодМодуляСтраницаРасширеннаяПодсказка" id="16">
 						<Visible>false</Visible>
 						<Enabled>false</Enabled>
@@ -415,6 +422,8 @@
 							<v8:content>Данные для обработки страница</v8:content>
 						</v8:item>
 					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ДанныеДляОбработкиСтраницаРасширеннаяПодсказка" id="18">
 						<Visible>false</Visible>
 						<Enabled>false</Enabled>
@@ -452,6 +461,8 @@
 											<v8:content>Код модуля обработки страница</v8:content>
 										</v8:item>
 									</ToolTip>
+									<Group>Vertical</Group>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="КодМодуляОбработкиСтраницаРасширеннаяПодсказка" id="53">
 										<Visible>false</Visible>
 										<Enabled>false</Enabled>

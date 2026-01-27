@@ -1,8 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<Group>Vertical</Group>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
@@ -68,6 +71,7 @@
 			</Title>
 			<Group>Horizontal</Group>
 			<Behavior>Usual</Behavior>
+			<Representation>WeakSeparation</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаОсновнаяРасширеннаяПодсказка" id="128"/>
 			<ChildItems>
@@ -100,6 +104,8 @@
 									<v8:content>Группа код по ссылке</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаКодПоСсылкеРасширеннаяПодсказка" id="93"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаГруппировкиТиповКода" id="112">
@@ -118,7 +124,6 @@
 										<CheckBoxField name="КодДляОбработчиковОбновления" id="106">
 											<DataPath>КодДляОбработчиковОбновления</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="КодДляОбработчиковОбновленияКонтекстноеМеню" id="107"/>
 											<ExtendedTooltip name="КодДляОбработчиковОбновленияРасширеннаяПодсказка" id="108"/>
 										</CheckBoxField>
@@ -126,9 +131,11 @@
 								</UsualGroup>
 								<Table name="СписокЗначенийПоСсылке" id="74">
 									<Representation>List</Representation>
+									<RowSelectionMode>Cell</RowSelectionMode>
 									<Header>false</Header>
-									<HorizontalLines>false</HorizontalLines>
-									<VerticalLines>false</VerticalLines>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
+									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>СписокЗначенийПоСсылке</DataPath>
@@ -195,6 +202,7 @@
 										<InputField name="СписокЗначенийПоСсылкеЗначение" id="87">
 											<DataPath>СписокЗначенийПоСсылке.Value</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СписокЗначенийПоСсылкеЗначениеКонтекстноеМеню" id="88"/>
 											<ExtendedTooltip name="СписокЗначенийПоСсылкеЗначениеРасширеннаяПодсказка" id="89"/>
 										</InputField>
@@ -215,6 +223,8 @@
 									<v8:content>Группа код по метаданным</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаКодПоМетаданнымРасширеннаяПодсказка" id="95"/>
 							<ChildItems>
 								<LabelDecoration name="ИнформацияОбИспользовании" id="117">
@@ -241,28 +251,27 @@
 											<v8:content>Группа настройки</v8:content>
 										</v8:item>
 									</ToolTip>
+									<Group>HorizontalIfPossible</Group>
 									<Behavior>Usual</Behavior>
+									<Representation>WeakSeparation</Representation>
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="123"/>
 									<ChildItems>
 										<CheckBoxField name="УчитыватьСтандартныеРеквизиты" id="66">
 											<DataPath>УчитыватьСтандартныеРеквизиты</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="УчитыватьСтандартныеРеквизитыКонтекстноеМеню" id="72"/>
 											<ExtendedTooltip name="УчитыватьСтандартныеРеквизитыРасширеннаяПодсказка" id="110"/>
 										</CheckBoxField>
 										<CheckBoxField name="ИспользоватьЗаполнитьЗначения" id="39">
 											<DataPath>ИспользоватьЗаполнитьЗначения</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьЗаполнитьЗначенияКонтекстноеМеню" id="44"/>
 											<ExtendedTooltip name="ИспользоватьЗаполнитьЗначенияРасширеннаяПодсказка" id="51"/>
 										</CheckBoxField>
 										<CheckBoxField name="ВыводитьВсеТипы" id="67">
 											<DataPath>ВыводитьВсеТипы</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВыводитьВсеТипыКонтекстноеМеню" id="68"/>
 											<ExtendedTooltip name="ВыводитьВсеТипыРасширеннаяПодсказка" id="69"/>
 										</CheckBoxField>
@@ -270,6 +279,8 @@
 								</UsualGroup>
 								<Table name="ДеревоМетаданных" id="14">
 									<Representation>Tree</Representation>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
@@ -350,6 +361,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<ThreeState>true</ThreeState>
 													<ContextMenu name="ДеревоМетаданныхПометкаКонтекстноеМеню" id="58"/>
 													<ExtendedTooltip name="ДеревоМетаданныхПометкаРасширеннаяПодсказка" id="59"/>
@@ -362,6 +374,7 @@
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<FileDragMode>AsFile</FileDragMode>
 													<ContextMenu name="ДеревоМетаданныхКартинкаКонтекстноеМеню" id="63"/>
 													<ExtendedTooltip name="ДеревоМетаданныхКартинкаРасширеннаяПодсказка" id="64"/>
@@ -370,6 +383,7 @@
 													<DataPath>ДеревоМетаданных.Представление</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоМетаданныхПредставлениеКонтекстноеМеню" id="28"/>
 													<ExtendedTooltip name="ДеревоМетаданныхПредставлениеРасширеннаяПодсказка" id="29"/>
 												</InputField>
@@ -379,6 +393,7 @@
 											<DataPath>ДеревоМетаданных.Данные</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДеревоМетаданныхДанныеКонтекстноеМеню" id="31"/>
 											<ExtendedTooltip name="ДеревоМетаданныхДанныеРасширеннаяПодсказка" id="32"/>
 										</InputField>
@@ -386,6 +401,7 @@
 											<DataPath>ДеревоМетаданных.ТипыРеквизитов</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДеревоМетаданныхТипыРеквизитовКонтекстноеМеню" id="34"/>
 											<ExtendedTooltip name="ДеревоМетаданныхТипыРеквизитовРасширеннаяПодсказка" id="35"/>
 										</InputField>
@@ -393,7 +409,7 @@
 											<DataPath>ДеревоМетаданных.СтандартныйРеквизит</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДеревоМетаданныхСтандартныйРеквизитКонтекстноеМеню" id="37"/>
 											<ExtendedTooltip name="ДеревоМетаданныхСтандартныйРеквизитРасширеннаяПодсказка" id="38"/>
 										</CheckBoxField>
@@ -408,6 +424,8 @@
 									<v8:content>Движения документа</v8:content>
 								</v8:item>
 							</Title>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаКодДвиженияДокументаРасширеннаяПодсказка" id="142">
 								<Visible>false</Visible>
 								<Enabled>false</Enabled>
@@ -428,7 +446,9 @@
 								</InputField>
 								<Table name="ИменаРегистров" id="164">
 									<Representation>List</Representation>
+									<RowSelectionMode>Cell</RowSelectionMode>
 									<Header>false</Header>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>ИменаРегистров</DataPath>
 									<RowPictureDataPath>ИменаРегистров.Picture</RowPictureDataPath>
@@ -523,7 +543,6 @@
 											<ChildItems>
 												<CheckBoxField name="ИменаРегистровПометка" id="180">
 													<DataPath>ИменаРегистров.Check</DataPath>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИменаРегистровПометкаКонтекстноеМеню" id="181"/>
 													<ExtendedTooltip name="ИменаРегистровПометкаРасширеннаяПодсказка" id="182">
 														<Visible>false</Visible>
@@ -555,6 +574,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<Behavior>Usual</Behavior>
+					<Representation>WeakSeparation</Representation>
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="ГруппаРезультатаПраваяРасширеннаяПодсказка" id="46"/>
 					<ChildItems>

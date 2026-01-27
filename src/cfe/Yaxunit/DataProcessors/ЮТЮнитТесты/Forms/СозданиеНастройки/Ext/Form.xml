@@ -1,15 +1,18 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Конфигурация запуска тестов</v8:content>
 		</v8:item>
 	</Title>
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
@@ -21,7 +24,9 @@
 			<Representation>Tree</Representation>
 			<ChangeRowSet>false</ChangeRowSet>
 			<ChangeRowOrder>false</ChangeRowOrder>
+			<RowSelectionMode>Cell</RowSelectionMode>
 			<Header>false</Header>
+			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 			<FileDragMode>AsFile</FileDragMode>
 			<DataPath>ДеревоТестов</DataPath>
 			<RowPictureDataPath>ДеревоТестов.ТипОбъекта</RowPictureDataPath>
@@ -119,6 +124,7 @@
 			<ChildItems>
 				<InputField name="ФайлКонфигурации" id="55">
 					<DataPath>ФайлКонфигурации</DataPath>
+					<MarkRequiredComplete>true</MarkRequiredComplete>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<ChoiceButton>true</ChoiceButton>
 					<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -149,12 +155,12 @@
 					</Title>
 					<Group>Vertical</Group>
 					<Behavior>Usual</Behavior>
+					<Representation>WeakSeparation</Representation>
 					<ThroughAlign>Use</ThroughAlign>
 					<ExtendedTooltip name="ГруппаОтчетыРасширеннаяПодсказка" id="76"/>
 					<ChildItems>
 						<CheckBoxField name="ОтобразитьОтчет" id="27">
 							<DataPath>ОтобразитьОтчет</DataPath>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтобразитьОтчетКонтекстноеМеню" id="70"/>
 							<ExtendedTooltip name="ОтобразитьОтчетРасширеннаяПодсказка" id="30"/>
 						</CheckBoxField>
@@ -199,6 +205,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
+							<Representation>WeakSeparation</Representation>
 							<ThroughAlign>Use</ThroughAlign>
 							<ExtendedTooltip name="ГруппаЛогированиеРасширеннаяПодсказка" id="91"/>
 							<ChildItems>
@@ -222,7 +229,6 @@
 								</InputField>
 								<CheckBoxField name="ЛогированиеВКонсоль" id="84">
 									<DataPath>ЛогированиеВКонсоль</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЛогированиеВКонсольКонтекстноеМеню" id="85"/>
 									<ExtendedTooltip name="ЛогированиеВКонсольРасширеннаяПодсказка" id="86"/>
 								</CheckBoxField>
@@ -237,11 +243,11 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
+							<Representation>WeakSeparation</Representation>
 							<ExtendedTooltip name="ГруппаПрочееРасширеннаяПодсказка" id="93"/>
 							<ChildItems>
 								<CheckBoxField name="ЗакрытьПослеТестирования" id="103">
 									<DataPath>ЗакрытьПослеТестирования</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗакрытьПослеТестированияКонтекстноеМеню" id="104"/>
 									<ExtendedTooltip name="ЗакрытьПослеТестированияРасширеннаяПодсказка" id="105"/>
 								</CheckBoxField>
@@ -268,6 +274,7 @@
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаНастройкиЗапуска" id="53">
+					<Group>HorizontalIfPossible</Group>
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
